@@ -1,7 +1,7 @@
 <?php
 
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'rambo_shop2');
+define('DB_NAME', 'rambo_shop');
 define('DB_USER', 'root');
 define('DB_PASS', 'Hungvn1020981!');
 
