@@ -1,7 +1,11 @@
-<section class="relative bg-surface-container-highest overflow-hidden border-b border-outline-variant/30">
-  <div class="absolute inset-0 lego-stud-pattern opacity-40 pointer-events-none"></div>
+<section
+  class="relative overflow-hidden border-b border-outline-variant/30"
+  style="background-image: linear-gradient(rgba(20, 10, 10, 0.06), rgba(20, 10, 10, 0.09)), url('Public/images/banner1.webp'); background-size: cover; background-position: center;"
+>
   <div class="relative max-w-7xl mx-auto px-margin-mobile md:px-margin py-14 md:py-20 grid lg:grid-cols-2 gap-space-xl items-center">
+    
     <div>
+      
       <span class="inline-flex items-center gap-1 bg-primary/10 border border-primary/20 text-primary font-label-md font-bold px-3 py-1 rounded-full"><span class="material-symbols-outlined text-base">verified_user</span>VỀ RAMBO STORE</span>
       <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg font-black uppercase mt-4">Nơi đam mê <span class="text-primary">gạch LEGO</span> bắt đầu</h1>
       <p class="mt-4 text-body-lg text-on-surface-variant max-w-xl">RAMBO STORE là hệ thống phân phối mô hình LEGO chính hãng, mang đến cho người chơi Việt Nam những bộ gạch nhập khẩu nguyên seal, giá minh bạch và dịch vụ hậu mãi tận tâm.</p>
@@ -10,7 +14,7 @@
         <a href="#showroom" class="bg-white border border-slate-200 hover:border-on-surface font-bold px-7 py-3.5 rounded-xl">Xem showroom</a>
       </div>
     </div>
-    <div class="rounded-3xl overflow-hidden shadow-2xl border border-outline-variant/30"><img src="<?= e(HERO_IMG) ?>" alt="RAMBO STORE" class="w-full h-full object-cover"></div>
+    <div class="rounded-3xl overflow-hidden shadow-2xl border border-outline-variant/30"><img src="Public/images/banner1.webp" alt="RAMBO STORE" class="w-full h-full object-cover"></div>
   </div>
 </section>
 <main class="max-w-7xl mx-auto w-full px-margin-mobile md:px-margin py-space-xl space-y-space-xl">
