@@ -14,6 +14,7 @@ function nav_cls($pages, $cur) {
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title><?= e($pageTitle ?? 'RAMBO STORE - Hệ Thống LEGO Chính Hãng Số 1 Việt Nam') ?></title>
+    <link rel="icon" type="image/png" href="Public/images/favicon.png">
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet" />
