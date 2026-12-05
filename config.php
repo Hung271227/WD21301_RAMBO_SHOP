@@ -3,7 +3,7 @@
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'rambo_shop');
 define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_PASS', 'Hungvn1020981!');
 
 define('SHIP_FREE_FROM', 1000000);
 define('UPLOAD_DIR', __DIR__ . '/uploads/');
