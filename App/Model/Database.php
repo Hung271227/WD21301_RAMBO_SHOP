@@ -1,6 +1,9 @@
+
 <?php
+
 require_once __DIR__ . '/../../config.php';
 
+// Kết nối PDO dùng chung (1 kết nối cho toàn bộ request)
 class Database
 {
     private static $pdo = null;
@@ -20,8 +23,8 @@ class Database
                 );
             } catch (PDOException $ex) {
                 die(
-                    'Không kết nối được database. Hãy import database/rambo_shop.sql và kiểm tra config.php.<br><small>'
-                    . e($ex->getMessage()) .
+                    'Không kết nối được database. Hãy import database/rambo_shop.sql và kiểm tra config.php.<br><small>' .
+                    e($ex->getMessage()) .
                     '</small>'
                 );
             }
@@ -62,7 +65,7 @@ class Database
 
     public function lastId()
     {
-        return (int) self::$pdo->lastInsertId();
+        return (int)self::$pdo->lastInsertId();
     }
 
     public function begin()
