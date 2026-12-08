@@ -257,7 +257,7 @@ $maxSale = $maxSale ?: 20;
       <article class="group bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/30 hover:shadow-xl transition-all duration-300">
         <div class="overflow-hidden">
           <img
-            src="assets/images/lego-beginner.jpg"
+            src="Public/images/bannernm.webp"
             alt="Bộ LEGO dành cho người mới bắt đầu"
             class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"
           />
@@ -277,7 +277,7 @@ $maxSale = $maxSale ?: 20;
       <article class="group bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/30 hover:shadow-xl transition-all duration-300">
         <div class="overflow-hidden">
           <img
-            src="assets/images/lego-collector.jpg"
+            src="Public/images/bannersuutam.jpg"
             alt="Mô hình LEGO dành cho nhà sưu tầm"
             class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"
           />
@@ -297,7 +297,7 @@ $maxSale = $maxSale ?: 20;
       <article class="group bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/30 hover:shadow-xl transition-all duration-300">
         <div class="overflow-hidden">
           <img
-            src="assets/images/lego-family.jpg"
+            src="Public/images/bannergd.png"
             alt="Gia đình cùng nhau lắp ráp LEGO"
             class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"
           />
